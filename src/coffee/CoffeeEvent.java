@@ -3,9 +3,7 @@ package coffee;
 import java.time.Instant;
 import java.util.Objects;
 
-/**
- * Неизменяемый класс, представляющий событие, связанное с заказом кофе.
- */
+
 public final class CoffeeEvent {
     public enum Status { RECEIVED, PREPARING, READY, DELIVERED, CANCELLED }
 

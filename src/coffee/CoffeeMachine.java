@@ -5,10 +5,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-/**
- * Класс CoffeeMachine — наблюдаемый субъект (Subject).
- * Он уведомляет всех подписчиков о статусе заказов кофе.
- */
+
 public class CoffeeMachine implements Subject {
 
     private final List<Observer> observers = new ArrayList<>();

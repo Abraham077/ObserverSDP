@@ -1,8 +1,5 @@
 package coffee;
 
-/**
- * Наблюдатель, который отображает статусы заказов для баристы.
- */
 public class BaristaDisplay implements Observer {
     @Override
     public void update(CoffeeEvent event) {

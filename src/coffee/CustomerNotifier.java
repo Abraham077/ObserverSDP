@@ -1,8 +1,5 @@
 package coffee;
 
-/**
- * Наблюдатель, уведомляющий клиента о статусе его заказа.
- */
 public class CustomerNotifier implements Observer {
 
     private final String customerName;

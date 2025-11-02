@@ -3,9 +3,6 @@ package coffee;
 import java.util.HashMap;
 import java.util.Map;
 
-/**
- * Наблюдатель, который управляет запасами ингредиентов.
- */
 public class InventoryService implements Observer {
 
     private final Map<String, Integer> stock = new HashMap<>();
